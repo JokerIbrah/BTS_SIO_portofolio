@@ -2,11 +2,67 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-11-30T13:43:48.368Z",
+  "generatedAt": "2026-12-01T05:48:05.828Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1641"
+    },
+    {
+      "title": "Vulnérabilité dans Kaspersky Container Security",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1642"
+    },
+    {
+      "title": "Vulnérabilité dans les produits HPE Aruba Networking",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1643"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Cisco",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1644"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Apache Struts",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1645"
+    },
+    {
+      "title": "Multiples vulnérabilités dans GLPI",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1646"
+    },
+    {
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-050",
+      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "type": "actualite",
+      "id": "CERTFR-2026-ACT-050"
+    },
     {
       "title": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
@@ -278,54 +334,6 @@ window.CERT_FR_DATA = {
       "description": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
       "type": "avis",
       "id": "CERTFR-2026-AVI-1614"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Roundcube Webmail",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1602/",
-      "date": "Mon, 23 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1602"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Edge",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
-      "date": "Mon, 23 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1603"
-    },
-    {
-      "title": "Vulnérabilité dans Microsoft Office",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
-      "date": "Mon, 23 Nov 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1604"
-    },
-    {
-      "title": "Vulnérabilité dans Mattermost Server",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
-      "date": "Mon, 23 Nov 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1605"
-    },
-    {
-      "title": "Multiples vulnérabilités dans MongoDB",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
-      "date": "Mon, 23 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1606"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Synology",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
-      "date": "Mon, 23 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1607"
     },
     {
       "title": "Bulletin d'actualité CERTFR-2026-ACT-049",
@@ -798,14 +806,6 @@ window.CERT_FR_DATA = {
       "description": "Le 15 octobre 2025, F5 a publié un avis de sécurité concernant entre autres la vulnérabilité CVE-2025-53521. Celle-ci affecte BIG-IP APM et permet à un attaquant non authentifié d'exécuter du code à distance. Le 29 mars 2026, l'éditeur indique que cette vulnérabilité est exploitée activement. Le...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-004"
-    },
-    {
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-013",
-      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-013/",
-      "date": "Mon, 30 Mar 2026 00:00:00 +0000",
-      "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-      "type": "actualite",
-      "id": "CERTFR-2026-ACT-013"
     },
     {
       "title": "Note d’alerte – Ciblage des messageries instantanées",
