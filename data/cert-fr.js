@@ -2,11 +2,51 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-01T05:48:05.828Z",
+  "generatedAt": "2026-12-02T02:34:56.311Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Multiples vulnérabilités dans les produits Foxit",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+      "date": "Tue, 01 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1647"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Shibboleth Service Provider",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+      "date": "Tue, 01 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1648"
+    },
+    {
+      "title": "Multiples vulnérabilités dans OpenOffice",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+      "date": "Tue, 01 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1649"
+    },
+    {
+      "title": "Vulnérabilité dans Samba",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+      "date": "Tue, 01 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1650"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Citrix XenServer",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+      "date": "Tue, 01 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1651"
+    },
     {
       "title": "Vulnérabilité dans VMware Tanzu RabbitMQ",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
@@ -278,46 +318,6 @@ window.CERT_FR_DATA = {
       "description": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'information (ANSSI) a constaté de multiples compromissions de réseaux de...",
       "type": "dur",
       "id": "CERTFR-2026-DUR-001"
-    },
-    {
-      "title": "Vulnérabilité dans Google Chrome",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
-      "date": "Tue, 24 Nov 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1608"
-    },
-    {
-      "title": "Vulnérabilité dans Laravel",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-      "date": "Tue, 24 Nov 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1609"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Postfix",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-      "date": "Tue, 24 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1610"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Traefik",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-      "date": "Tue, 24 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1611"
-    },
-    {
-      "title": "Vulnérabilité dans les produits F5",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-      "date": "Tue, 24 Nov 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1612"
     },
     {
       "title": "Multiples vulnérabilités dans OpenSSL",
