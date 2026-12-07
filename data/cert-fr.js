@@ -2,11 +2,59 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-07T08:30:32.738Z",
+  "generatedAt": "2026-12-07T22:53:43.496Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "date": "Mon, 07 Dec 2026 00:00:00 +0000",
+      "description": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
+      "type": "alerte",
+      "id": "CERTFR-2026-ALE-019"
+    },
+    {
+      "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+      "date": "Mon, 07 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1681"
+    },
+    {
+      "title": "Multiples vulnérabilités dans MongoDB",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+      "date": "Mon, 07 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1682"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Tenable OT",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+      "date": "Mon, 07 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1683"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+      "date": "Mon, 07 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft indique que la vulnérabilité CVE-2026-145693 est...",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1684"
+    },
+    {
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-051",
+      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+      "date": "Mon, 07 Dec 2026 00:00:00 +0000",
+      "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "type": "actualite",
+      "id": "CERTFR-2026-ACT-051"
+    },
     {
       "title": "Multiples vulnérabilités dans Shibboleth Identity Provider",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
@@ -280,30 +328,6 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-AVI-1651"
     },
     {
-      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
-      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1641"
-    },
-    {
-      "title": "Vulnérabilité dans Kaspersky Container Security",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
-      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1642"
-    },
-    {
-      "title": "Vulnérabilité dans les produits HPE Aruba Networking",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
-      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1643"
-    },
-    {
       "title": "Multiples vulnérabilités dans les produits Cisco",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
       "date": "Mon, 30 Nov 2026 00:00:00 +0000",
@@ -336,14 +360,6 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-ACT-050"
     },
     {
-      "title": "Multiples vulnérabilités dans les produits IBM",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-      "date": "Fri, 27 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1640"
-    },
-    {
       "title": "Recommandations de sécurisation des liaisons inter-sites",
       "link": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
       "date": "Wed, 25 Nov 2026 00:00:00 +0000",
@@ -360,20 +376,20 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-ACT-049"
     },
     {
-      "title": "Vulnérabilité dans Oracle Java SE",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-      "date": "Wed, 18 Nov 2026 00:00:00 +0000",
-      "description": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
-      "type": "alerte",
-      "id": "CERTFR-2026-ALE-016"
-    },
-    {
       "title": "Multiples vulnérabilités dans F5 NGINX",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
       "date": "Wed, 18 Nov 2026 00:00:00 +0000",
       "description": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-017"
+    },
+    {
+      "title": "Vulnérabilité dans Oracle Java SE",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+      "date": "Wed, 18 Nov 2026 00:00:00 +0000",
+      "description": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
+      "type": "alerte",
+      "id": "CERTFR-2026-ALE-016"
     },
     {
       "title": "Bulletin d'actualité CERTFR-2026-ACT-048",
@@ -800,14 +816,6 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-ACT-015"
     },
     {
-      "title": "Expiration de certificats Secure Boot en juin 2026",
-      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-014/",
-      "date": "Thu, 02 Apr 2026 00:00:00 +0000",
-      "description": "Le démarrage sécurisé (UEFI Secure Boot) est une fonctionnalité de sécurité disponible sur les ordinateurs PC clients et serveurs depuis 2011. Son rôle est de sécuriser la séquence de démarrage de l’appareil, en vérifiant l’intégrité du code exécuté entre la mise sous tension et le démarrage du...",
-      "type": "actualite",
-      "id": "CERTFR-2026-ACT-014"
-    },
-    {
       "title": "Vulnérabilité dans F5 BIG-IP Access Policy Manager",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-004/",
       "date": "Tue, 31 Mar 2026 00:00:00 +0000",
@@ -958,14 +966,6 @@ window.CERT_FR_DATA = {
       "description": "In September 2024, ANSSI observed an attack campaign seeking initial access to French entities’ networks through the exploitation of several zero-day vulnerabilities on Ivanti Cloud Service Appliance (CSA) devices. French organizations from governmental, telecommunications, media, finance, and...",
       "type": "cti",
       "id": "CERTFR-2025-CTI-009"
-    },
-    {
-      "title": "[MàJ] Vulnérabilité dans Roundcube",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-008/",
-      "date": "Thu, 05 Jun 2025 00:00:00 +0000",
-      "description": "[Mise à jour du 06 juin 2025] Une preuve de concept est publiquement disponible. [Publication initiale] Le 01 juin 2025, Roundcube a publié des correctifs concernant une vulnérabilité critique affectant son portail de messagerie ainsi que tous les produits l'incluant (par exemple cPanel et...",
-      "type": "alerte",
-      "id": "CERTFR-2025-ALE-008"
     }
   ]
 };
