@@ -2,11 +2,67 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-08T10:56:54.855Z",
+  "generatedAt": "2026-12-08T23:34:49.477Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Multiples vulnérabilités dans Apereo CAS",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+      "date": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1685"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+      "date": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1686"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Google Android",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+      "date": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1687"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Siemens",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+      "date": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1688"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Schneider Electric",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+      "date": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1689"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Windows",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+      "date": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1690"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits SAP",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+      "date": "Tue, 08 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1691"
+    },
     {
       "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
@@ -288,68 +344,12 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-AVI-1659"
     },
     {
-      "title": "Multiples vulnérabilités dans les produits Foxit",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
-      "date": "Tue, 01 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1647"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Shibboleth Service Provider",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
-      "date": "Tue, 01 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1648"
-    },
-    {
-      "title": "Multiples vulnérabilités dans OpenOffice",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
-      "date": "Tue, 01 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1649"
-    },
-    {
-      "title": "Vulnérabilité dans Samba",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
-      "date": "Tue, 01 Dec 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1650"
-    },
-    {
       "title": "Multiples vulnérabilités dans Citrix XenServer",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
       "date": "Tue, 01 Dec 2026 00:00:00 +0000",
       "description": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
       "type": "avis",
       "id": "CERTFR-2026-AVI-1651"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Cisco",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
-      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1644"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Apache Struts",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
-      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1645"
-    },
-    {
-      "title": "Multiples vulnérabilités dans GLPI",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
-      "date": "Mon, 30 Nov 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1646"
     },
     {
       "title": "Bulletin d'actualité CERTFR-2026-ACT-050",
