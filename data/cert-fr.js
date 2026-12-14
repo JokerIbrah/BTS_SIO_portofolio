@@ -2,11 +2,27 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-14T00:55:59.886Z",
+  "generatedAt": "2026-12-14T19:20:01.571Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Multiples vulnérabilités dans Xen",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+      "date": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1737"
+    },
+    {
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-052",
+      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+      "date": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploitée d'une analyse de risques pour prioriser l'application...",
+      "type": "actualite",
+      "id": "CERTFR-2026-ACT-052"
+    },
     {
       "title": "Vulnérabilité dans Microsoft Windows",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
@@ -219,17 +235,9 @@ window.CERT_FR_DATA = {
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourner des...",
+      "description": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-020"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Office",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1698"
     },
     {
       "title": "Multiples vulnérabilités dans Microsoft .Net",
@@ -830,14 +838,6 @@ window.CERT_FR_DATA = {
       "description": "Depuis le début d’année 2026, les assistants personnels autonomes de type OpenClaw, Claude Cowork et d’autres solutions en sources ouvertes connaissent une adoption particulièrement soutenue. Contrairement aux assistants conversationnels classiques, ces assistants personnels autonomes ne se...",
       "type": "actualite",
       "id": "CERTFR-2026-ACT-016"
-    },
-    {
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-015",
-      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-015/",
-      "date": "Tue, 07 Apr 2026 00:00:00 +0000",
-      "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-      "type": "actualite",
-      "id": "CERTFR-2026-ACT-015"
     },
     {
       "title": "Vulnérabilité dans F5 BIG-IP Access Policy Manager",
