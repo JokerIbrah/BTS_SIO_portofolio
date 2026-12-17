@@ -2,11 +2,43 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-17T09:53:48.747Z",
+  "generatedAt": "2026-12-17T17:55:43.484Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Vulnérabilité dans Cisco ASA et FTD",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+      "date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "description": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à un attaquant non authentifié de...",
+      "type": "alerte",
+      "id": "CERTFR-2026-ALE-023"
+    },
+    {
+      "title": "Vulnérabilité dans Drupal",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+      "date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1741"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Cisco",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+      "date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1742"
+    },
+    {
+      "title": "Evolution des publications vulnérabilités du CERT FR",
+      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+      "date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "description": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 actuellement) d’un...",
+      "type": "actualite",
+      "id": "CERTFR-2026-ACT-053"
+    },
     {
       "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
@@ -259,25 +291,9 @@ window.CERT_FR_DATA = {
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a publié...",
+      "description": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance sur la/les machine(s) impactée(s). L'éditeur propose un...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-020"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Adobe",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1703"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Ivanti",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1704"
     },
     {
       "title": "Multiples vulnérabilités dans Node.js",
@@ -408,20 +424,20 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-AVI-1569"
     },
     {
-      "title": "Multiples vulnérabilités dans F5 NGINX",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
-      "date": "Wed, 18 Nov 2026 00:00:00 +0000",
-      "description": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
-      "type": "alerte",
-      "id": "CERTFR-2026-ALE-017"
-    },
-    {
       "title": "Vulnérabilité dans Oracle Java SE",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
       "date": "Wed, 18 Nov 2026 00:00:00 +0000",
       "description": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-016"
+    },
+    {
+      "title": "Multiples vulnérabilités dans F5 NGINX",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+      "date": "Wed, 18 Nov 2026 00:00:00 +0000",
+      "description": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
+      "type": "alerte",
+      "id": "CERTFR-2026-ALE-017"
     },
     {
       "title": "Bulletin d'actualité CERTFR-2026-ACT-048",
@@ -824,14 +840,6 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-ACT-018"
     },
     {
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-017",
-      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-017/",
-      "date": "Mon, 13 Apr 2026 00:00:00 +0000",
-      "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-      "type": "actualite",
-      "id": "CERTFR-2026-ACT-017"
-    },
-    {
       "title": "Vulnérabilités et risques des produits d’automatisation par IA agentique sur les postes de travail",
       "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-016/",
       "date": "Mon, 13 Apr 2026 00:00:00 +0000",
@@ -958,14 +966,6 @@ window.CERT_FR_DATA = {
       "description": "Le 26 août 2025, Citrix a publié un bulletin de sécurité (cf. section Documentation) concernant, entre autres, la vulnérabilité CVE-2025-7775. Celle-ci permet une exécution de code arbitraire à distance et affecte toutes les versions de Citrix NetScaler ADC et NetScaler Gateway, dans certaines...",
       "type": "alerte",
       "id": "CERTFR-2025-ALE-012"
-    },
-    {
-      "title": "Incidents de sécurité dans les pare-feux SonicWall",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-011/",
-      "date": "Tue, 05 Aug 2025 00:00:00 +0000",
-      "description": "[Mise à jour du 7 août 2025] Le 6 août 2025, SonicWall a remplacé une partie de son communiqué initial pour indiquer que les incidents de sécurité évoqués étaient vraisemblablement corrélés à la vulnérabilité CVE-2024-40766. Celle-ci a fait l'objet d'un bulletin de sécurité, SNWLID-2024-0015 (cf....",
-      "type": "alerte",
-      "id": "CERTFR-2025-ALE-011"
     }
   ]
 };
