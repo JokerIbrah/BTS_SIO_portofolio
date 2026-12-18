@@ -2,11 +2,35 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-18T12:49:03.719Z",
+  "generatedAt": "2026-12-18T19:46:06.806Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+      "date": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "description": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+      "type": "alerte",
+      "id": "CERTFR-2026-ALE-024"
+    },
+    {
+      "title": "Vulnérabilité dans Node.js",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+      "date": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1745"
+    },
+    {
+      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+      "date": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1746"
+    },
     {
       "title": "Vulnérabilité dans Cisco ASA et FTD",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
@@ -32,20 +56,20 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-AVI-1742"
     },
     {
-      "title": "Multiples vulnérabilités dans PHP",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
-      "date": "Thu, 17 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1743"
-    },
-    {
       "title": "Vulnérabilité dans Keycloak",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
       "date": "Thu, 17 Dec 2026 00:00:00 +0000",
       "description": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
       "type": "avis",
       "id": "CERTFR-2026-AVI-1744"
+    },
+    {
+      "title": "Multiples vulnérabilités dans PHP",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+      "date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1743"
     },
     {
       "title": "Evolution des publications vulnérabilités du CERT-FR",
@@ -310,22 +334,6 @@ window.CERT_FR_DATA = {
       "description": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance sur la/les machine(s) impactée(s). L'éditeur propose un...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-020"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Curl",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1707"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Laravel",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1708"
     },
     {
       "title": "Vulnérabilité dans Microsoft Office",
@@ -958,14 +966,6 @@ window.CERT_FR_DATA = {
       "description": "Depuis 2021, Apple envoie des campagnes de notifications aux individus ciblés par des attaques menées à l’aide de logiciels espions. Ces logiciels, tels que Pegasus, Predator, Graphite ou Triangulation sont particulièrement sophistiqués et difficiles à détecter. Ces attaques complexes ciblent des...",
       "type": "cti",
       "id": "CERTFR-2025-CTI-010"
-    },
-    {
-      "title": "Vulnérabilité dans Citrix NetScaler ADC et NetScaler Gateway",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-012/",
-      "date": "Tue, 26 Aug 2025 00:00:00 +0000",
-      "description": "Le 26 août 2025, Citrix a publié un bulletin de sécurité (cf. section Documentation) concernant, entre autres, la vulnérabilité CVE-2025-7775. Celle-ci permet une exécution de code arbitraire à distance et affecte toutes les versions de Citrix NetScaler ADC et NetScaler Gateway, dans certaines...",
-      "type": "alerte",
-      "id": "CERTFR-2025-ALE-012"
     }
   ]
 };
