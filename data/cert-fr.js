@@ -2,7 +2,7 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-18T05:25:58.106Z",
+  "generatedAt": "2026-12-18T12:49:03.719Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
@@ -32,7 +32,23 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-AVI-1742"
     },
     {
-      "title": "Evolution des publications vulnérabilités du CERT FR",
+      "title": "Multiples vulnérabilités dans PHP",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+      "date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1743"
+    },
+    {
+      "title": "Vulnérabilité dans Keycloak",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+      "date": "Thu, 17 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1744"
+    },
+    {
+      "title": "Evolution des publications vulnérabilités du CERT-FR",
       "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
       "date": "Thu, 17 Dec 2026 00:00:00 +0000",
       "description": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 actuellement) d’un...",
@@ -294,22 +310,6 @@ window.CERT_FR_DATA = {
       "description": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance sur la/les machine(s) impactée(s). L'éditeur propose un...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-020"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Node.js",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1705"
-    },
-    {
-      "title": "Vulnérabilité dans les produits Belden",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1706"
     },
     {
       "title": "Multiples vulnérabilités dans Curl",
