@@ -2,11 +2,19 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-21T10:38:26.554Z",
+  "generatedAt": "2026-12-21T21:04:27.902Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Menace associée aux environnements agentiques offensifs et recommandations",
+      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+      "date": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "description": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une augmentation des compromissions de...",
+      "type": "cti",
+      "id": "CERTFR-2026-CTI-011"
+    },
     {
       "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
@@ -387,7 +395,7 @@ window.CERT_FR_DATA = {
       "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
       "date": "Wed, 02 Dec 2026 00:00:00 +0000",
-      "description": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual Instance sont activement exploitées. Dans...",
+      "description": "**[Mise à jour du 21 décembre 2026]** Le 17 décembre 2026, Mitel a mis à jour son bulletin de sécurité MISA-2026-0015 dans lequel il mentionne les versions de correctif à appliquer aux logiciels vulnérables ainsi que les identifiants et le descriptif des vulnérabilités corrigées. L'éditeur...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-018"
     },
@@ -928,20 +936,20 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2025-ALE-014"
     },
     {
-      "title": "Téléphones mobiles : État de la menace depuis 2015",
-      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
-      "date": "Wed, 26 Nov 2025 00:00:00 +0000",
-      "description": "English version : 🇬🇧 Les téléphones mobiles font aujourd'hui partie du quotidien. L'augmentation croissante des usages, aussi bien liés à la vie personnelle que professionnelle, en font une cible de choix pour les attaquants. Comme tout équipement informatique, et bien que de nouvelles mesures de...",
-      "type": "cti",
-      "id": "CERTFR-2025-CTI-012"
-    },
-    {
       "title": "🇬🇧 Mobile phones : Threat landscape since 2015",
       "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-013/",
       "date": "Wed, 26 Nov 2025 00:00:00 +0000",
       "description": "Version française: 🇫🇷 Mobile phones are an integral part of everyday life. Their use in every aspect of life, personal as well as professional, makes them a prime target for malicious actors. Mobile phones actually offer unique opportunities for attackers, stemming from their specific use and...",
       "type": "cti",
       "id": "CERTFR-2025-CTI-013"
+    },
+    {
+      "title": "Téléphones mobiles : État de la menace depuis 2015",
+      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
+      "date": "Wed, 26 Nov 2025 00:00:00 +0000",
+      "description": "English version : 🇬🇧 Les téléphones mobiles font aujourd'hui partie du quotidien. L'augmentation croissante des usages, aussi bien liés à la vie personnelle que professionnelle, en font une cible de choix pour les attaquants. Comme tout équipement informatique, et bien que de nouvelles mesures de...",
+      "type": "cti",
+      "id": "CERTFR-2025-CTI-012"
     },
     {
       "title": "Opération ENDGAME de novembre 2025",
@@ -958,14 +966,6 @@ window.CERT_FR_DATA = {
       "description": "**[Mise à jour du 07 novembre 2025]** Le 5 novembre 2025, Cisco a mis a jour son billet de blogue initialement publié le 25 septembre 2025 (cf. section Documentation). L'éditeur déclare avoir connaissance d'une nouvelle attaque, affectant les équipements ASA et FTD vulnérables, qui cause un déni...",
       "type": "alerte",
       "id": "CERTFR-2025-ALE-013"
-    },
-    {
-      "title": "Campagne de notifications de menace envoyée par Apple",
-      "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-010/",
-      "date": "Thu, 11 Sep 2025 00:00:00 +0000",
-      "description": "Depuis 2021, Apple envoie des campagnes de notifications aux individus ciblés par des attaques menées à l’aide de logiciels espions. Ces logiciels, tels que Pegasus, Predator, Graphite ou Triangulation sont particulièrement sophistiqués et difficiles à détecter. Ces attaques complexes ciblent des...",
-      "type": "cti",
-      "id": "CERTFR-2025-CTI-010"
     }
   ]
 };
