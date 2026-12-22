@@ -2,11 +2,43 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-22T10:16:54.567Z",
+  "generatedAt": "2026-12-22T19:21:04.053Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Vulnérabilité dans PingIdentity PingAM",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+      "date": "Tue, 22 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1747"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Apple",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+      "date": "Tue, 22 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1748"
+    },
+    {
+      "title": "Vulnérabilité dans les produits Vitejs",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+      "date": "Tue, 22 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1749"
+    },
+    {
+      "title": "Vulnérabilité dans les produits Carel",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+      "date": "Tue, 22 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1750"
+    },
     {
       "title": "Menace associée aux environnements agentiques offensifs et recommandations",
       "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
@@ -342,38 +374,6 @@ window.CERT_FR_DATA = {
       "description": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance sur la/les machine(s) impactée(s). L'éditeur propose un...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-020"
-    },
-    {
-      "title": "Vulnérabilité dans Microsoft Office",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1709"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Windows",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1710"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Microsoft",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1711"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits F5",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1712"
     },
     {
       "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
