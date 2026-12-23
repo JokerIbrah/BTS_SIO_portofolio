@@ -2,11 +2,27 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-23T10:04:46.557Z",
+  "generatedAt": "2026-12-23T19:00:14.789Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Vulnérabilité dans Evidian Web Access Manager",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+      "date": "Wed, 23 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1751"
+    },
+    {
+      "title": "Vulnérabilité dans MongoDB Ops Manager",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+      "date": "Wed, 23 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1752"
+    },
     {
       "title": "Vulnérabilité dans PingIdentity PingAM",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
@@ -288,30 +304,6 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-ALE-022"
     },
     {
-      "title": "Multiples vulnérabilités dans Xen",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
-      "date": "Thu, 10 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1713"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Apache HTTP Server",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-      "date": "Thu, 10 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1714"
-    },
-    {
-      "title": "Multiples vulnérabilités dans LibreNMS",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-      "date": "Thu, 10 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1715"
-    },
-    {
       "title": "Multiples vulnérabilités dans les produits Palo Alto Networks",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
       "date": "Thu, 10 Dec 2026 00:00:00 +0000",
@@ -374,6 +366,14 @@ window.CERT_FR_DATA = {
       "description": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance sur la/les machine(s) impactée(s). L'éditeur propose un...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-020"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Ivanti",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+      "date": "Wed, 09 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1704"
     },
     {
       "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM",
