@@ -2,11 +2,27 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-24T10:25:49.602Z",
+  "generatedAt": "2026-12-24T18:45:34.625Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Multiples vulnérabilités dans les produits Papercut",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "date": "Thu, 24 Dec 2026 00:00:00 +0000",
+      "description": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+      "type": "alerte",
+      "id": "CERTFR-2026-ALE-025"
+    },
+    {
+      "title": "Vulnérabilité dans Apache Tomcat",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "date": "Thu, 24 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1753"
+    },
     {
       "title": "Vulnérabilité dans Evidian Web Access Manager",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
@@ -302,14 +318,6 @@ window.CERT_FR_DATA = {
       "description": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-022"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Palo Alto Networks",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
-      "date": "Thu, 10 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Palo Alto Networks...",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1716"
     },
     {
       "title": "Multiples vulnérabilités dans Traefik",
@@ -958,14 +966,6 @@ window.CERT_FR_DATA = {
       "description": "Dans le cadre de l'opération de coopération judiciaire internationale ENDGAME lancée en mai 2024, de nouvelles actions de démantèlement ont été menées contre les infrastructures liées à des codes cybercriminels depuis la semaine du 3 novembre 2025. Ces opérations ont impliqué les autorités...",
       "type": "cti",
       "id": "CERTFR-2025-CTI-011"
-    },
-    {
-      "title": "[MàJ] Multiples vulnérabilités dans Cisco ASA et FTD",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-013/",
-      "date": "Thu, 25 Sep 2025 00:00:00 +0000",
-      "description": "**[Mise à jour du 07 novembre 2025]** Le 5 novembre 2025, Cisco a mis a jour son billet de blogue initialement publié le 25 septembre 2025 (cf. section Documentation). L'éditeur déclare avoir connaissance d'une nouvelle attaque, affectant les équipements ASA et FTD vulnérables, qui cause un déni...",
-      "type": "alerte",
-      "id": "CERTFR-2025-ALE-013"
     }
   ]
 };
