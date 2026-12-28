@@ -2,11 +2,35 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-28T11:34:18.766Z",
+  "generatedAt": "2026-12-28T22:29:49.602Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Vulnérabilité dans Forgejo",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+      "date": "Mon, 28 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1754"
+    },
+    {
+      "title": "Vulnérabilité dans HestiaCP",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+      "date": "Mon, 28 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1755"
+    },
+    {
+      "title": "Multiples vulnérabilités dans easypanel",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+      "date": "Mon, 28 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1756"
+    },
     {
       "title": "Multiples vulnérabilités dans les produits Papercut",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
@@ -318,30 +342,6 @@ window.CERT_FR_DATA = {
       "description": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-022"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Traefik",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-      "date": "Thu, 10 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1717"
-    },
-    {
-      "title": "Vulnérabilité dans Cisco Secure Email Gateway",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-      "date": "Thu, 10 Dec 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1719"
-    },
-    {
-      "title": "Multiples vulnérabilités dans MongoDB",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-      "date": "Thu, 10 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1720"
     },
     {
       "title": "Multiples vulnérabilités dans Papercut",
