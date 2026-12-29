@@ -2,19 +2,11 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-29T07:10:39.560Z",
+  "generatedAt": "2026-12-29T17:17:09.617Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
-    {
-      "title": "Vulnérabilité dans Forgejo",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
-      "date": "Mon, 28 Dec 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1754"
-    },
     {
       "title": "Vulnérabilité dans HestiaCP",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
@@ -32,10 +24,18 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-AVI-1756"
     },
     {
-      "title": "Multiples vulnérabilités dans les produits Papercut",
+      "title": "Vulnérabilité dans Forgejo",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+      "date": "Mon, 28 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1754"
+    },
+    {
+      "title": "[Màj] Multiples vulnérabilités dans les produits Papercut",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
       "date": "Thu, 24 Dec 2026 00:00:00 +0000",
-      "description": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à...",
+      "description": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le descriptif des vulnérabilités corrigées...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-025"
     },
