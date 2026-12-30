@@ -2,11 +2,35 @@
    Fichier regenere automatiquement par la GitHub Action "Veille CERT-FR".
    Ne pas editer a la main. */
 window.CERT_FR_DATA = {
-  "generatedAt": "2026-12-30T06:32:45.932Z",
+  "generatedAt": "2026-12-30T17:01:23.532Z",
   "source": "CERT-FR / ANSSI — https://www.cert.ssi.gouv.fr/",
   "note": "Données publiques reprises à des fins de veille, avec lien vers la publication d'origine.",
   "count": 120,
   "items": [
+    {
+      "title": "Multiples vulnérabilités dans les produits Systancia",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+      "date": "Wed, 30 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1757"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Meteor",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+      "date": "Wed, 30 Dec 2026 00:00:00 +0000",
+      "description": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1758"
+    },
+    {
+      "title": "Vulnérabilité dans Apache Perl",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+      "date": "Wed, 30 Dec 2026 00:00:00 +0000",
+      "description": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "type": "avis",
+      "id": "CERTFR-2026-AVI-1759"
+    },
     {
       "title": "Vulnérabilité dans HestiaCP",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
@@ -216,22 +240,6 @@ window.CERT_FR_DATA = {
       "id": "CERTFR-2026-ACT-052"
     },
     {
-      "title": "Vulnérabilité dans Microsoft Windows",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
-      "date": "Fri, 11 Dec 2026 00:00:00 +0000",
-      "description": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1722"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Siemens Desigo CC",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
-      "date": "Fri, 11 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1723"
-    },
-    {
       "title": "Multiples vulnérabilités dans les produits Citrix",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
       "date": "Fri, 11 Dec 2026 00:00:00 +0000",
@@ -342,14 +350,6 @@ window.CERT_FR_DATA = {
       "description": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve dans le moteur anti-pourriels (*Anti-...",
       "type": "alerte",
       "id": "CERTFR-2026-ALE-022"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Papercut",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
-      "date": "Thu, 10 Dec 2026 00:00:00 +0000",
-      "description": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "type": "avis",
-      "id": "CERTFR-2026-AVI-1721"
     },
     {
       "title": "Multiples vulnérabilités dans les produits Fortinet",
